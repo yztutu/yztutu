@@ -14,7 +14,7 @@ Hi, I'm yztutu. I spend my spare time tinkering with servers and automation scri
   <img src="https://img.shields.io/badge/⚡_Quickdraw-Earned-36BCF7?style=for-the-badge" alt="Quickdraw" />
   <img src="https://img.shields.io/badge/🦈_Pull_Shark-Gold_x4-6f42c1?style=for-the-badge" alt="Pull Shark" />
   <img src="https://img.shields.io/badge/😎_YOLO-Earned-ff6f61?style=for-the-badge" alt="YOLO" />
-  <img src="https://img.shields.io/badge/🧠_Galaxy_Brain-x2-8957e5?style=for-the-badge" alt="Galaxy Brain" />
+  <img src="https://img.shields.io/badge/🧠_Galaxy_Brain-x4-8957e5?style=for-the-badge" alt="Galaxy Brain" />
   <img src="https://img.shields.io/badge/🫛_Pair_Extraordinaire-Earned-2ea44f?style=for-the-badge" alt="Pair Extraordinaire" />
   <img src="https://img.shields.io/badge/🏅_Developer_Program-Member-2ea44f?style=for-the-badge" alt="Developer Program" />
 </p>
