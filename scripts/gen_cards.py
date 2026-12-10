@@ -74,23 +74,6 @@ def fetch_total_stars():
     return total
 
 
-def fetch_merged_prs():
-    # GraphQL, not REST search: under the Actions GITHUB_TOKEN the search
-    # API returns a scope-restricted count (213 vs the real 1,165 when
-    # checked 2026-12-10), while pullRequests.totalCount is accurate.
-    result = api(
-        "https://api.github.com/graphql",
-        {
-            "query": "query($login: String!) { user(login: $login) "
-                     "{ pullRequests(states: MERGED) { totalCount } } }",
-            "variables": {"login": USER},
-        },
-    )
-    if result.get("errors"):
-        raise RuntimeError(f"GraphQL errors: {result['errors']}")
-    return result["data"]["user"]["pullRequests"]["totalCount"]
-
-
 CALENDAR_QUERY = """
 query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
@@ -189,7 +172,8 @@ def stats_svg(rows):
         f'<text x="25" y="38" font-size="18" font-weight="600" '
         f'fill="{ACCENT}">{escape(USER)}&#8217;s GitHub Stats</text>'
     )
-    y = 70
+    y = 70 if len(rows) >= 5 else 76
+    step = 22 if len(rows) >= 5 else 26
     for glyph, label, value in rows:
         out.append(
             f'<text x="25" y="{y}" font-size="14" fill="{GREEN}">{glyph}</text>'
@@ -202,7 +186,7 @@ def stats_svg(rows):
             f'<text x="{width - 25}" y="{y}" font-size="14" font-weight="600" '
             f'text-anchor="end" fill="{SECONDARY}">{escape(fmt(value))}</text>'
         )
-        y += 22
+        y += step
     out.append("</svg>")
     return "\n".join(out) + "\n"
 
@@ -359,14 +343,16 @@ def main():
 
     user = try_fetch(fetch_user, "user profile")
     stars = try_fetch(fetch_total_stars, "total stars")
-    merged = try_fetch(fetch_merged_prs, "merged PR count")
 
     rows = []
     if stars is not None:
         rows.append(("&#9733;", "Total Stars Earned", stars))
     rows.append(("&#128293;", "Total Contributions", total_contributions))
-    if merged is not None:
-        rows.append(("&#10548;", "Merged Pull Requests", merged))
+    # No merged-PR row: under the Actions GITHUB_TOKEN (and unauthenticated)
+    # both REST search and GraphQL pullRequests return only the publicly
+    # visible count (213 on 2026-12-10), far below the account's real
+    # merged total (1,165 via the owner's token). Omitting beats showing
+    # a misleading number.
     if user is not None:
         rows.append(("&#128101;", "Followers", user["followers"]))
         rows.append(("&#128230;", "Public Repositories",
@@ -383,7 +369,7 @@ def main():
         activity_svg(days, today), encoding="utf-8"
     )
     print(f"stars={stars} contributions={total_contributions} "
-          f"merged_prs={merged} followers="
+          f"followers="
           f"{user['followers'] if user else None} "
           f"public_repos={user['public_repos'] if user else None} "
           f"current_streak={current} longest_streak={longest}")
