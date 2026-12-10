@@ -18,12 +18,12 @@ USER = "yztutu"
 FIRST_YEAR = 2021  # account creation year; contribution history starts here
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
-BG = "#1a1b27"
-ACCENT = "#70a5fd"
-SECONDARY = "#bf91f3"
-GREEN = "#38bdae"
-TEXT = "#a9b1d6"
-MUTED = "#565f89"
+BG = "#0a1628"
+ACCENT = "#c9a86a"
+SECONDARY = "#e5c98c"
+GREEN = "#7fb069"
+TEXT = "#e8e3d8"
+MUTED = "#8a94a6"
 FONT = "'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif"
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -161,7 +161,7 @@ def card_open(width, height, title):
         f'height="{height}" viewBox="0 0 {width} {height}" '
         f'font-family="{FONT}" role="img" aria-label="{escape(title)}">',
         f'<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" '
-        f'rx="10" fill="{BG}" stroke="#2f354d"/>',
+        f'rx="10" fill="{BG}" stroke="#22314d"/>',
     ]
 
 
