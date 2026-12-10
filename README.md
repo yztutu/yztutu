@@ -22,12 +22,12 @@ Hi, I'm yztutu. I spend my spare time tinkering with servers and automation scri
 ## 📊 Dashboard
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yztutu&show_icons=true&count_private=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=yztutu&theme=tokyonight" alt="GitHub streak" />
+  <img height="170" src="assets/stats.svg" alt="GitHub stats" />
+  <img height="170" src="assets/streak.svg" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yztutu&theme=tokyo-night&hide_border=true" alt="activity graph" />
+  <img src="assets/activity.svg" alt="activity graph" />
 </p>
 
 ## 📚 Projects I Maintain
@@ -51,6 +51,5 @@ Long-running archives, updated hourly since 2021:
 - [jiaoben](https://github.com/yztutu/jiaoben) — my personal script collection, a bit of everything
 
 <p align="center">
-  <img src="https://count.getloli.com/get/@yztutu" alt="visitors" /><br/>
   <sub><i>One commit a day keeps your girlfriend away.</i></sub>
 </p>
