@@ -1,25 +1,48 @@
-![yztutu](assets/banner.webp)
+![Scarlett Hayes](assets/banner.webp)
 
 <p align="center">
-  <i>Tinkering with servers in my spare time, archiving the things I love, one day at a time.</i><br/>
-  <sub>Servers · Automation · Trending archives · Blog <a href="https://tyoo.top">tyoo.top</a></sub>
+  <i>Elegance is a system that runs itself.</i><br/>
+  <sub>Open-source tools · Data archives since 2021 · Security research</sub>
 </p>
-
-Hi, I'm yztutu. I spend my spare time tinkering with servers and automation scripts. I maintain several long-running data archive projects — updated hourly since 2021 — and I contribute fixes and improvements to open source, with merged PRs along the way. Lately I've been building small, sharp tools like [server-doctor](https://github.com/yztutu/server-doctor) and [ai-doctor](https://github.com/yztutu/ai-doctor).
-
-## 🏆 Trophy Cabinet
 
 <p align="center">
-  <img src="https://img.shields.io/badge/⭐_Starstruck-Earned-ffd700?style=for-the-badge" alt="Starstruck" />
-  <img src="https://img.shields.io/badge/⚡_Quickdraw-Earned-36BCF7?style=for-the-badge" alt="Quickdraw" />
-  <img src="https://img.shields.io/badge/🦈_Pull_Shark-Gold_x4-6f42c1?style=for-the-badge" alt="Pull Shark" />
-  <img src="https://img.shields.io/badge/😎_YOLO-Earned-ff6f61?style=for-the-badge" alt="YOLO" />
-  <img src="https://img.shields.io/badge/🧠_Galaxy_Brain-x4-8957e5?style=for-the-badge" alt="Galaxy Brain" />
-  <img src="https://img.shields.io/badge/🫛_Pair_Extraordinaire-Gold_x4-6f42c1?style=for-the-badge" alt="Pair Extraordinaire" />
-  <img src="https://img.shields.io/badge/🏅_Developer_Program-Member-2ea44f?style=for-the-badge" alt="Developer Program" />
+  <img src="https://img.shields.io/badge/PyPI-cn--reader-c9a86a?style=for-the-badge&labelColor=0a1628" alt="PyPI" />
+  <img src="https://img.shields.io/badge/MCP-Server-c9a86a?style=for-the-badge&labelColor=0a1628" alt="MCP" />
+  <img src="https://img.shields.io/badge/Streak-1%2C511_days-c9a86a?style=for-the-badge&labelColor=0a1628" alt="Streak" />
+  <img src="https://img.shields.io/badge/Merged_PRS-1%2C166-c9a86a?style=for-the-badge&labelColor=0a1628" alt="Merged_PRS" />
 </p>
 
-## 📊 Dashboard
+---
+
+### Featured Work
+
+**[cn-reader](https://github.com/yztutu/cn-reader)** — *Read the Chinese internet from your AI assistant.*
+One command gives Claude, Cursor and any MCP client native access to X, Weibo, Bilibili, Tieba, Zhihu, V2EX, Baidu and Toutiao. Zero dependencies, no API keys.
+
+```bash
+pip install cn-reader
+uvx cn-reader mcp
+```
+
+Also in the toolbox: [server-doctor](https://github.com/yztutu/server-doctor) · [ai-doctor](https://github.com/yztutu/ai-doctor) · [surge-modules](https://github.com/yztutu/surge-modules) · [time-museum](https://github.com/yztutu/time-museum)
+
+---
+
+### Trophy Cabinet
+
+<p align="center">
+  <img src="https://img.shields.io/badge/⭐_Starstruck-Earned-c9a86a?style=for-the-badge&labelColor=0a1628" alt="⭐_Starstruck" />
+  <img src="https://img.shields.io/badge/⚡_Quickdraw-Earned-c9a86a?style=for-the-badge&labelColor=0a1628" alt="⚡_Quickdraw" />
+  <img src="https://img.shields.io/badge/🦈_Pull_Shark-Gold_x4-c9a86a?style=for-the-badge&labelColor=0a1628" alt="🦈_Pull_Shark" />
+  <img src="https://img.shields.io/badge/😎_YOLO-Earned-c9a86a?style=for-the-badge&labelColor=0a1628" alt="😎_YOLO" />
+  <img src="https://img.shields.io/badge/🧠_Galaxy_Brain-x4-c9a86a?style=for-the-badge&labelColor=0a1628" alt="🧠_Galaxy_Brain" />
+  <img src="https://img.shields.io/badge/🫛_Pair_Extraordinaire-Gold_x4-c9a86a?style=for-the-badge&labelColor=0a1628" alt="🫛_Pair_Extraordinaire" />
+  <img src="https://img.shields.io/badge/🏅_Developer_Program-Member-c9a86a?style=for-the-badge&labelColor=0a1628" alt="🏅_Developer_Program" />
+</p>
+
+---
+
+### Dashboard
 
 <p align="center">
   <img height="170" src="assets/stats.svg" alt="GitHub stats" />
@@ -38,25 +61,20 @@ Hi, I'm yztutu. I spend my spare time tinkering with servers and automation scri
   </picture>
 </p>
 
-## 📚 Projects I Maintain
+---
 
-Long-running archives, updated hourly since 2021:
+### Long-Running Archives
+
+Hourly since 2021 — the quiet machinery behind the profile:
 
 | Project | About |
 | --- | --- |
-| [Zhihu Trending Topics](https://github.com/yztutu/zhihu-trending-hot-questions) | Hourly archive of Zhihu's trending topics, running since 2021 ![stars](https://img.shields.io/github/stars/yztutu/zhihu-trending-hot-questions?style=social) |
+| [Zhihu Trending Topics](https://github.com/yztutu/zhihu-trending-hot-questions) | Hourly archive of Zhihu's trending topics ![stars](https://img.shields.io/github/stars/yztutu/zhihu-trending-hot-questions?style=social) |
 | [Zhihu Hot Search](https://github.com/yztutu/zhihu-trending-top-search) | Hourly archive of Zhihu's hot search list ![stars](https://img.shields.io/github/stars/yztutu/zhihu-trending-top-search?style=social) |
 | [Weibo Hot Search](https://github.com/yztutu/weibo-trending-hot-search) | Hourly archive of Weibo's hot search list ![stars](https://img.shields.io/github/stars/yztutu/weibo-trending-hot-search?style=social) |
-| [Today's Hot List](https://github.com/yztutu/today-hot) | Weibo, Zhihu, Bilibili and more — five trending lists on one page, updated hourly ![stars](https://img.shields.io/github/stars/yztutu/today-hot?style=social) |
-| [Daily Tech Brief](https://github.com/yztutu/morning-news) | One brief every morning: headlines, tech news and trending GitHub projects ![stars](https://img.shields.io/github/stars/yztutu/morning-news?style=social) |
-| [GitHub Chinese Trending Daily](https://github.com/yztutu/github-cn-trending) | Tracking Chinese projects on the trending list, with short notes ![stars](https://img.shields.io/github/stars/yztutu/github-cn-trending?style=social) |
-
-## 🛠 Toolbox
-
-- [server-doctor](https://github.com/yztutu/server-doctor) — one-command server & IP health check with a 0–100 score
-- [ai-doctor](https://github.com/yztutu/ai-doctor) — one-command health check for OpenAI-compatible LLM APIs
-- [UptimeFlare](https://github.com/yztutu/UptimeFlare) — uptime monitoring for my little sites
-- [jiaoben](https://github.com/yztutu/jiaoben) — my personal script collection, a bit of everything
+| [Today's Hot List](https://github.com/yztutu/today-hot) | Five trending lists on one page, updated hourly ![stars](https://img.shields.io/github/stars/yztutu/today-hot?style=social) |
+| [Daily Tech Brief](https://github.com/yztutu/morning-news) | Headlines, tech news and trending GitHub projects, every morning ![stars](https://img.shields.io/github/stars/yztutu/morning-news?style=social) |
+| [GitHub Chinese Trending Daily](https://github.com/yztutu/github-cn-trending) | Chinese projects on the trending list, with short notes ![stars](https://img.shields.io/github/stars/yztutu/github-cn-trending?style=social) |
 
 <p align="center">
   <sub><i>One commit a day keeps your girlfriend away.</i></sub>
