@@ -30,6 +30,14 @@ Hi, I'm yztutu. I spend my spare time tinkering with servers and automation scri
   <img src="assets/activity.svg" alt="activity graph" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yztutu/yztutu/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yztutu/yztutu/output/github-contribution-grid-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/yztutu/yztutu/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
 ## 📚 Projects I Maintain
 
 Long-running archives, updated hourly since 2021:
