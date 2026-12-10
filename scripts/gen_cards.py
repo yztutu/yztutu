@@ -9,7 +9,6 @@ import json
 import os
 import sys
 import urllib.error
-import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -76,9 +75,20 @@ def fetch_total_stars():
 
 
 def fetch_merged_prs():
-    q = urllib.parse.quote(f"author:{USER} type:pr is:merged")
-    result = api(f"https://api.github.com/search/issues?q={q}&per_page=1")
-    return result["total_count"]
+    # GraphQL, not REST search: under the Actions GITHUB_TOKEN the search
+    # API returns a scope-restricted count (213 vs the real 1,165 when
+    # checked 2026-12-10), while pullRequests.totalCount is accurate.
+    result = api(
+        "https://api.github.com/graphql",
+        {
+            "query": "query($login: String!) { user(login: $login) "
+                     "{ pullRequests(states: MERGED) { totalCount } } }",
+            "variables": {"login": USER},
+        },
+    )
+    if result.get("errors"):
+        raise RuntimeError(f"GraphQL errors: {result['errors']}")
+    return result["data"]["user"]["pullRequests"]["totalCount"]
 
 
 CALENDAR_QUERY = """
