@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="170" viewBox="0 0 495 170" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="yztutu's GitHub Stats">
-<rect x="0.5" y="0.5" width="494" height="169" rx="10" fill="#1a1b27" stroke="#2f354d"/>
-<text x="25" y="38" font-size="18" font-weight="600" fill="#70a5fd">yztutu&#8217;s GitHub Stats</text>
-<text x="25" y="76" font-size="14" fill="#38bdae">&#9733;</text>
-<text x="52" y="76" font-size="14" fill="#a9b1d6">Total Stars Earned</text>
-<text x="470" y="76" font-size="14" font-weight="600" text-anchor="end" fill="#bf91f3">50</text>
-<text x="25" y="102" font-size="14" fill="#38bdae">&#128293;</text>
-<text x="52" y="102" font-size="14" fill="#a9b1d6">Total Contributions</text>
-<text x="470" y="102" font-size="14" font-weight="600" text-anchor="end" fill="#bf91f3">97,006</text>
-<text x="25" y="128" font-size="14" fill="#38bdae">&#128101;</text>
-<text x="52" y="128" font-size="14" fill="#a9b1d6">Followers</text>
-<text x="470" y="128" font-size="14" font-weight="600" text-anchor="end" fill="#bf91f3">11</text>
-<text x="25" y="154" font-size="14" fill="#38bdae">&#128230;</text>
-<text x="52" y="154" font-size="14" fill="#a9b1d6">Public Repositories</text>
-<text x="470" y="154" font-size="14" font-weight="600" text-anchor="end" fill="#bf91f3">70</text>
+<rect x="0.5" y="0.5" width="494" height="169" rx="10" fill="#0a1628" stroke="#22314d"/>
+<text x="25" y="38" font-size="18" font-weight="600" fill="#c9a86a">yztutu&#8217;s GitHub Stats</text>
+<text x="25" y="76" font-size="14" fill="#7fb069">&#9733;</text>
+<text x="52" y="76" font-size="14" fill="#e8e3d8">Total Stars Earned</text>
+<text x="470" y="76" font-size="14" font-weight="600" text-anchor="end" fill="#e5c98c">50</text>
+<text x="25" y="102" font-size="14" fill="#7fb069">&#128293;</text>
+<text x="52" y="102" font-size="14" fill="#e8e3d8">Total Contributions</text>
+<text x="470" y="102" font-size="14" font-weight="600" text-anchor="end" fill="#e5c98c">97,029</text>
+<text x="25" y="128" font-size="14" fill="#7fb069">&#128101;</text>
+<text x="52" y="128" font-size="14" fill="#e8e3d8">Followers</text>
+<text x="470" y="128" font-size="14" font-weight="600" text-anchor="end" fill="#e5c98c">11</text>
+<text x="25" y="154" font-size="14" fill="#7fb069">&#128230;</text>
+<text x="52" y="154" font-size="14" fill="#e8e3d8">Public Repositories</text>
+<text x="470" y="154" font-size="14" font-weight="600" text-anchor="end" fill="#e5c98c">70</text>
 </svg>
