@@ -41,4 +41,7 @@ jobs:
             exit 0
           fi
           git commit -m "chore: update profile cards [skip ci]"
+          # main may have advanced while generating; replay on top of it
+          # (the freshly generated cards win any SVG conflict).
+          git pull --rebase -X theirs origin main
           git push
