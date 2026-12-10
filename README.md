@@ -28,20 +28,6 @@ Also in the toolbox: [server-doctor](https://github.com/yztutu/server-doctor) ·
 
 ---
 
-### Trophy Cabinet
-
-<p align="center">
-  <img src="https://img.shields.io/badge/⭐_Starstruck-Earned-c9a86a?style=for-the-badge&labelColor=0a1628" alt="⭐_Starstruck" />
-  <img src="https://img.shields.io/badge/⚡_Quickdraw-Earned-c9a86a?style=for-the-badge&labelColor=0a1628" alt="⚡_Quickdraw" />
-  <img src="https://img.shields.io/badge/🦈_Pull_Shark-Gold_x4-c9a86a?style=for-the-badge&labelColor=0a1628" alt="🦈_Pull_Shark" />
-  <img src="https://img.shields.io/badge/😎_YOLO-Earned-c9a86a?style=for-the-badge&labelColor=0a1628" alt="😎_YOLO" />
-  <img src="https://img.shields.io/badge/🧠_Galaxy_Brain-x4-c9a86a?style=for-the-badge&labelColor=0a1628" alt="🧠_Galaxy_Brain" />
-  <img src="https://img.shields.io/badge/🫛_Pair_Extraordinaire-Gold_x4-c9a86a?style=for-the-badge&labelColor=0a1628" alt="🫛_Pair_Extraordinaire" />
-  <img src="https://img.shields.io/badge/🏅_Developer_Program-Member-c9a86a?style=for-the-badge&labelColor=0a1628" alt="🏅_Developer_Program" />
-</p>
-
----
-
 ### Dashboard
 
 <p align="center">
