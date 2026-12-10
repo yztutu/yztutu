@@ -2,7 +2,7 @@
 <rect x="0.5" y="0.5" width="494" height="169" rx="10" fill="#0a1628" stroke="#22314d"/>
 <line x1="165" y1="30" x2="165" y2="140" stroke="#8a94a6" stroke-opacity="0.4"/>
 <line x1="330" y1="30" x2="330" y2="140" stroke="#8a94a6" stroke-opacity="0.4"/>
-<text x="82" y="72" font-size="26" font-weight="700" text-anchor="middle" fill="#e8e3d8">97,029</text>
+<text x="82" y="72" font-size="26" font-weight="700" text-anchor="middle" fill="#e8e3d8">97,030</text>
 <text x="82" y="96" font-size="13" text-anchor="middle" fill="#c9a86a">Total Contributions</text>
 <text x="82" y="116" font-size="11" text-anchor="middle" fill="#8a94a6">since 2021</text>
 <circle cx="247" cy="72" r="40" fill="none" stroke="#7fb069" stroke-width="3"/>
